@@ -7,5 +7,5 @@ def files(dir: str = "dices") -> list[str]:
     pictures: list[str] = []
     for file in os.listdir(dir):
         if file.endswith(EXTENTIONS):
-            pictures.append(file)
+            pictures.append(f"{dir}/{file}")
     return pictures
